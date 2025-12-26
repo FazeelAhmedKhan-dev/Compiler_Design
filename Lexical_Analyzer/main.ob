@@ -1,0 +1,5 @@
+func Demo(a) {
+    show(a);
+    b = a + 5;
+    restore b;
+}
